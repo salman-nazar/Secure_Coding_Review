@@ -5,7 +5,7 @@
 Secure Code Analyzer is a Python-based static analysis tool that scans Python source files and detects common security vulnerabilities.
 
 ## Features
-
+ 
 - Function Level Analysis
 - Hardcoded Secret Detection
 - eval() Detection
