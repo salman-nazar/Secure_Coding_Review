@@ -1,0 +1,35 @@
+SECURE CODE REVIEW REPORT
+==================================================
+
+Function: login
+Line Number: 1
+----------------------------------------
+Vulnerability : Hardcoded Secret
+Risk          : Sensitive information found in source code.
+Recommended Fix: Store secrets in environment variables.
+
+Vulnerability : Unvalidated Input
+Risk          : User input is accepted without validation.
+Recommended Fix: Validate and sanitize all user inputs.
+
+Vulnerability : Unvalidated Input
+Risk          : User input is accepted without validation.
+Recommended Fix: Validate and sanitize all user inputs.
+
+Vulnerability : Code Injection
+Risk          : Use of eval() may execute malicious code.
+Recommended Fix: Replace eval() with safer alternatives such as ast.literal_eval().
+
+
+Function: execute
+Line Number: 12
+----------------------------------------
+Vulnerability : Unvalidated Input
+Risk          : User input is accepted without validation.
+Recommended Fix: Validate and sanitize all user inputs.
+
+Vulnerability : Code Execution
+Risk          : exec() can run arbitrary code.
+Recommended Fix: Avoid exec() and use controlled logic.
+
+
